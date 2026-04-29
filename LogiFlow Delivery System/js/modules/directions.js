@@ -1,1 +1,0 @@
-(function(){function init(){const btn=document.getElementById('directionsBtn');if(btn)btn.onclick=()=>alert('Google Maps directions: Select a stop first.');}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
